@@ -3,7 +3,7 @@
  "package": "ipymarkup",
  "version": "1.0.0",
  "title": "مكتبة ipymarkup للغة APL",
- "description": "مكتبة ipymarkup للغة APL. كلمات عربية للغة APL تلف حزمة ipymarkup.",
+ "description": "عرض نتائج تحليل النصوص بصريًا بأسماء عربية: لوحات الألوان وشجرة الإعراب.",
  "entry": "ipymarkup_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
